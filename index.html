@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0706">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Espeto do Sul">
+<meta property="og:title" content="Espeto do Sul — Churrascaria em Aracaju">
+<meta property="og:description" content="Três unidades em Aracaju: comida do dia a dia e rodízio de carnes.">
+<title>Espeto do Sul — Churrascaria em Aracaju</title>
+<meta name="description" content="Espeto do Sul: três unidades em Aracaju com quentinha, marmita, comida por quilo, buffet e rodízio de carnes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<noscript><style>.intro{display:none}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+<div class="intro" id="intro" role="dialog" aria-label="Boas-vindas">
+  <div class="intro-brasas" aria-hidden="true"></div>
+  <div class="intro-in">
+    <img class="intro-logo" src="assets/img/logo.png" alt="Espeto do Sul Churrascaria" width="462" height="173">
+    <span class="linha" aria-hidden="true"></span>
+    <p class="intro-t">Seja bem-vindo à <strong>Espeto do Sul</strong></p>
+    <p class="intro-sub">Tradição, brasa e sabor em Aracaju</p>
+    <div class="carrega" id="carrega" aria-live="polite">
+      <div class="barra"><i id="barra-i"></i></div>
+      <span id="carrega-t">Acendendo a brasa… 0%</span>
+    </div>
+    <button class="entrar" id="entrar" type="button" hidden><span>Clique para entrar
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+  </div>
+</div>
+
+<!-- Vídeo de fundo do site (loop, mudo). Troque os arquivos em assets/video mantendo os nomes. -->
+<div class="fundo" aria-hidden="true">
+  <video id="hv" autoplay muted loop playsinline preload="auto" poster="assets/img/hero-poster.jpg">
+    <source src="assets/video/espeto-hero-vertical.mp4" type="video/mp4" media="(orientation: portrait)">
+    <source src="assets/video/espeto-hero.mp4" type="video/mp4">
+  </video>
+  <div class="vel"></div>
+</div>
+<header id="topo">
+  <div class="wrap bar">
+    <a class="logo" href="#inicio" aria-label="Espeto do Sul, início"><img src="assets/img/logo.png" alt="Espeto do Sul Churrascaria" width="462" height="173"></a>
+    <button class="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav id="menu" aria-label="Principal">
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre nós</a></li>
+        <li><a href="#gastronomia">Nossa gastronomia</a></li>
+        <li><a href="#rodizio">Rodízio</a></li>
+        <li><a href="#unidades">Unidades</a></li>
+        <li><a href="#contato">Contato</a></li>
+        <li><a class="btn sm" href="#unidades">Localizar unidade</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" id="inicio">
+  <canvas id="brasas" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h1>O sabor do churrasco que reúne você.</h1>
+    <p><span>Da refeição do dia a dia aos momentos especiais, existe sempre uma Espeto do Sul esperando por você.</span></p>
+    <div class="acoes">
+      <a class="btn" href="#unidades">Conheça nossas unidades</a>
+      <a class="btn ghost" href="#rodizio">Descubra nosso rodízio</a>
+    </div>
+  </div>
+</section>
+
+<div class="faixa" aria-hidden="true"><div class="trilho" id="trilho"></div></div>
+
+<section class="sec" id="sobre">
+  <div class="wrap sobre">
+    <div>
+      <h2>Três casas, um mesmo jeito de servir.</h2>
+      <p class="lead" style="margin-top:1.5rem">A Espeto do Sul tem três unidades em Aracaju. Em todas, você encontra a comida do dia a dia. Na Santa Lúcia, o rodízio de carnes.</p>
+    </div>
+    <div class="foto" id="foto-sobre" role="img" aria-label="Espaço reservado para foto oficial">Foto oficial da rede<br>(a enviar)</div>
+  </div>
+</section>
+
+<section class="sec" id="gastronomia" style="background:rgba(21,12,10,.78)">
+  <div class="wrap">
+    <h2>Nossa gastronomia</h2>
+    <div class="blocos">
+      <article class="bloco"><h3>Quentinha</h3><p>P com 2 proteínas, M com 3 e G com 4. Só carne ou mista (boi, frango, toscana e porco). Em todas as unidades.</p></article>
+      <article class="bloco"><h3>Comida por quilo</h3><p>Monte o prato do seu jeito, em todas as unidades.</p></article>
+      <article class="bloco"><h3>Buffet</h3><p>Atendimento diurno nas três unidades.</p></article>
+      <article class="bloco destaque"><h3>Rodízio de almoço</h3><p>Na Santa Lúcia, às sextas, sábados, domingos e feriados.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec rodizio" id="rodizio">
+  <div class="wrap">
+    <h2>Rodízio de carnes</h2>
+    <div class="pares um">
+      <article class="tarifa">
+        <h3>Rodízio de almoço</h3>
+        <p class="preco">R$ 80,00 <small>por pessoa</small></p>
+        <dl><dt>Dias</dt><dd>Sextas, sábados, domingos e feriados</dd>
+        <dt>Unidade</dt><dd>Santa Lúcia</dd></dl>
+      </article>
+    </div>
+    <p style="margin-top:1.5rem"><a class="btn" href="#un-santa-lucia">Ver a unidade Santa Lúcia</a></p>
+  </div>
+</section>
+
+<section class="sec" id="unidades">
+  <div class="wrap">
+    <h2>Nossas três unidades</h2>
+    <p class="lead" style="margin-top:1rem">Ligue, chame no WhatsApp ou trace a rota direto no card.</p>
+    <div class="chips" id="chips" role="group" aria-label="Ir para uma unidade"></div>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<section class="sec mapa" id="mapa" style="background:rgba(21,12,10,.78)">
+  <div class="wrap">
+    <h2>Como chegar</h2>
+    <ul id="lista-mapa"></ul>
+  </div>
+</section>
+
+<section class="sec" id="cardapio">
+  <div class="wrap">
+    <h2>Cardápio</h2>
+    <p class="lead" style="margin-top:1rem">Escolha a unidade e o período.</p>
+    <div class="abas" id="abas" role="tablist" aria-label="Cardápio por unidade"></div>
+    <div id="menu-corpo"></div>
+  </div>
+</section>
+
+<section class="sec" id="instagram" style="background:rgba(21,12,10,.78)">
+  <div class="wrap">
+    <h2>Um pouco do nosso sabor no seu feed.</h2>
+    <p class="lead" style="margin-top:1rem">Acompanhe a Espeto do Sul e fique por dentro das novidades.</p>
+    <!-- Futuro: substituir os tiles por publicações reais (feed oficial ou imagens enviadas) -->
+    <div class="galeria" id="galeria"></div>
+    <a class="btn" href="https://www.instagram.com/espetodosul.oficial/" target="_blank" rel="noopener">Seguir @espetodosul.oficial</a>
+  </div>
+</section>
+</main>
+
+<footer id="contato">
+  <div class="wrap">
+    <div class="rodape">
+      <div>
+        <a class="logo" href="#inicio"><img src="assets/img/logo.png" alt="Espeto do Sul Churrascaria" width="462" height="173"></a>
+        <p style="color:var(--mudo)">Churrascaria em Aracaju, Sergipe.</p>
+        <p><a href="https://www.instagram.com/espetodosul.oficial/" target="_blank" rel="noopener">@espetodosul.oficial</a></p>
+      </div>
+      <div>
+        <h3>Navegação</h3>
+        <ul>
+          <li><a href="#sobre">Sobre nós</a></li><li><a href="#gastronomia">Nossa gastronomia</a></li>
+          <li><a href="#rodizio">Rodízio</a></li><li><a href="#unidades">Unidades</a></li><li><a href="#mapa">Mapa</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Unidades</h3>
+        <ul id="rodape-un"></ul>
+      </div>
+    </div>
+    <p class="fim">© <span id="ano"></span> Espeto do Sul. Valores e horários sujeitos a alteração.</p>
+  </div>
+</footer>
+
+<div class="dock" id="dock" role="navigation" aria-label="Navegação rápida"><a href="#inicio" data-sec="inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg>Início</a><a href="#unidades" data-sec="unidades"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Unidades</a><a href="#rodizio" data-sec="rodizio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 4 5 5 5 10a5 5 0 01-10 0c0-2 1-3 2-4 0 2 1 3 2 3-1-3 0-6 1-9z"/></svg>Rodízio</a><a href="#cardapio" data-sec="cardapio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Cardápio</a><a href="#contato" data-sec="contato"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>Contato</a></div>
+<div class="rail" id="rail" role="navigation" aria-label="Seções do site"><a href="#inicio" data-sec="inicio"><span>Início</span><i></i></a><a href="#sobre" data-sec="sobre"><span>Sobre nós</span><i></i></a><a href="#gastronomia" data-sec="gastronomia"><span>Gastronomia</span><i></i></a><a href="#rodizio" data-sec="rodizio"><span>Rodízio</span><i></i></a><a href="#unidades" data-sec="unidades"><span>Unidades</span><i></i></a><a href="#mapa" data-sec="mapa"><span>Como chegar</span><i></i></a><a href="#cardapio" data-sec="cardapio"><span>Cardápio</span><i></i></a><a href="#instagram" data-sec="instagram"><span>Instagram</span><i></i></a><a href="#contato" data-sec="contato"><span>Contato</span><i></i></a></div>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

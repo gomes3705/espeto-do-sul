@@ -1,0 +1,7 @@
+{
+  "name": "espeto-do-sul-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site institucional da Espeto do Sul (estático, sem build)",
+  "scripts": { "dev": "npx serve ." }
+}
