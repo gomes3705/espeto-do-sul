@@ -64,6 +64,7 @@ document.getElementById("rodape-un").innerHTML=UNIDADES.map(u=>
 
 document.getElementById("galeria").innerHTML=GALERIA.length?GALERIA.slice(0,8).map(g=>`<div><img src="${esc(g.src)}" alt="${esc(g.alt||"Publicação da Espeto do Sul")}" loading="lazy"></div>`).join(""):Array.from({length:8},()=>"<div>Foto em breve</div>").join("");
 if(GALERIA.length)document.getElementById("galeria").classList.add("real");
+{const f=document.getElementById("foto-rodizio");if(f){if(SITE.fotoRodizio)f.innerHTML=`<img src="${esc(SITE.fotoRodizio)}" alt="Carnes assadas no espeto do rodízio" loading="lazy">`;else f.remove()}}
 if(SITE.fotoSobre){const f=document.getElementById("foto-sobre");f.className="foto tem";f.removeAttribute("role");f.innerHTML=`<img src="${esc(SITE.fotoSobre)}" alt="Espeto do Sul" loading="lazy">`}
 /* dados estruturados (SEO) gerados a partir de UNIDADES */
 (()=>{const t=document.createElement("script");t.type="application/ld+json";t.textContent=JSON.stringify({"@context":"https://schema.org","@graph":UNIDADES.map(u=>({"@type":"Restaurant",name:"Espeto do Sul – "+u.nome,servesCuisine:"Churrasco brasileiro",telephone:"+55"+u.tel.replace(/\D/g,""),address:{"@type":"PostalAddress",streetAddress:u.endereco.split(", Aracaju")[0],addressLocality:"Aracaju",addressRegion:"SE",addressCountry:"BR"}}))});document.head.appendChild(t)})();
