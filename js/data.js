@@ -2,8 +2,7 @@
 /* Para trocar o conteúdo do site, edite SOMENTE este arquivo (e coloque as imagens em assets/img). */
 const SITE={
  instagram:"https://www.instagram.com/espetodosul.oficial/",
- fotoSobre:"assets/img/insta-1.jpg",
- fotoRodizio:"assets/img/insta-3.jpg"   /* troque pela foto do rodízio quando chegar */            /* ex.: "assets/img/sobre.jpg" */
+ fotoSobre:"assets/img/insta-1.jpg"
 };
 /* Galeria do Instagram: até 8 itens. Ex.: {src:"assets/img/insta-1.jpg",alt:"Picanha na brasa"} */
 const GALERIA=[

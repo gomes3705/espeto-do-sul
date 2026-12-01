@@ -67,10 +67,10 @@ Ou abra a pasta no VS Code e use a extensão **Live Server**. Também funciona a
 | WhatsApp de uma unidade | `whatsapp: {confirmado:true, numero:"55799..."}` |
 | Horários | `horarios` e `horariosConfirmados` |
 | Cardápio | `CARDAPIO` (item no formato `"nome\|descrição\|preço"`; preço vazio oculta o valor; nova aba = novo objeto) |
-| Foto da seção Sobre / do Rodízio | `SITE.fotoSobre` / `SITE.fotoRodizio` |
+| Foto da seção Sobre | `SITE.fotoSobre` |
 | Galeria do Instagram | `GALERIA` (até 8 itens) |
 
-Preço e dias do rodízio estão em `index.html` (seção `#rodizio`).
+Preço, dias e itens inclusos do rodízio (carnes, buffet e sobremesa) estão em `index.html` (seção `#rodizio`).
 
 ## Vídeo de fundo
 
